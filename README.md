@@ -1,14 +1,14 @@
 ﻿# otiapois
 
-Building **browser-local, zero-upload utilities** for document workflows and messy spreadsheet hygiene — engineered so sensitive files never leave the user's device (`Content-Security-Policy: connect-src 'none'`).
+Building **browser-local, zero-upload commercial utilities** for Arabic document workflows and e-commerce spreadsheet operations — engineered so sensitive client files never leave the user's device (`Content-Security-Policy: connect-src 'none'`).
 
-## Featured Projects
+## Flagship Open-Source Products
 
-- **[ArabiForm](https://github.com/otiapois/arabiform)** (`v0.1.0`) — Client-side Arabic & Unicode AcroForm batch PDF studio (CSV / Excel `.xlsx` → deterministic ink-bounds preflight, full harakat & descender preservation, leading-zero protection, live PDF canvas preview, ZIP & merged printable PDF export).
-- **ImportMedic** *(M2 in progress — public release pending independent verification)* — Browser-local CSV import fixer & Shopify supplier-to-baseline scoped price diff studio with lossless untouched-column preservation and downloadable audit trails.
+- **[ArabiForm](https://github.com/otiapois/arabiform)** (`v1.3.0`) — Browser-local Arabic & Unicode AcroForm batch PDF studio (`CSV / multi-sheet .xlsx` → true glyph ink-bounds preflight with full harakat & BiDi preservation, leading-zero protection, interactive canvas field click-to-map, Arabic text hygiene & undo, local vector ISO 18004 QR stamps, bilingual print watermarks, A4 2-up print imposition with cut marks, bilingual cover manifests, and SHA-256 chain-of-custody receipts). Verified with 130 Vitest tests, 20,100 deterministic fuzz cases, 4x PyMuPDF pixel checks, and 110 Microsoft Edge E2E scenarios.
+- **[ImportMedic](https://github.com/otiapois/import-medic)** (`v1.2.0`) — Browser-local CSV repair workbench (Shopify, QuickBooks 3/4-col, Stripe, PayPal) and agency-grade multi-platform Price, Inventory & Sale Campaign studio (**Shopify, Shopify Markets, WooCommerce, BigCommerce**) with multi-supplier conflict resolution, tiered cost-bracket pricing, manual FX, 50,000-row 60fps Web Worker scale, margin analytics, standalone "Verify Before Import" inspector, paired bit-for-bit Rollback CSVs, offline HTML sign-off reports, and SHA-256 custody digests. Verified with 612 Vitest tests, 15,100 deterministic fuzz cases, and 142 Microsoft Edge E2E scenarios.
 
 ## Engineering Principles
 
-- **Verifiable zero-upload**: Pure client-side processing enforced by strict CSP (`connect-src 'none'`), bundled offline fonts/workers, and automated browser network assertions.
-- **Fail-closed on ambiguous data**: Never silently coerce leading zeros (`00123`), ambiguous dates (`01/02/2026`), or unsupported XFA/encrypted/signed PDFs.
-- **Real-environment verification**: Every release is verified against real golden fixtures, headless Microsoft Edge E2E, and 4x PyMuPDF pixel-level visual checks.
+- **Verifiable zero-upload**: Pure client-side processing enforced by strict CSP (`connect-src 'none'; worker-src 'self'; form-action 'none'`), locally bundled fonts and workers, and automated browser network assertions (`0` outbound requests).
+- **Fail-closed on ambiguous data**: Never silently coerce leading zeros (`00123`), ambiguous dates (`01/02/2026`), one-cent payment reconciliation errors, conflicting supplier prices, or unsupported XFA/encrypted/signed PDFs.
+- **Deterministic real-environment verification**: Every release is verified against real golden fixtures, tens of thousands of seeded fuzz cases, headless Microsoft Edge desktop/mobile E2E, WCAG AA contrast audits, and 4x PyMuPDF pixel checks.
