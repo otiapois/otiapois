@@ -2,9 +2,19 @@
 
 **English** · [العربية](#العربية) · [简体中文](#简体中文)
 
-Building **browser-local, zero-upload commercial utilities** for Arabic document workflows and e-commerce/accounting spreadsheet operations — engineered so sensitive client files never leave the user's device (`Content-Security-Policy: connect-src 'none'; worker-src 'self'`). Browse both live tools in one place at **[SmartBio Local Tools](https://www.smartbiocreator.top/tools/)**.
+Building **browser-local, zero-upload utilities** for Arabic document workflows and e-commerce/accounting spreadsheet operations — engineered so sensitive client files never leave your device (`Content-Security-Policy: connect-src 'none'; worker-src 'self'`). Open both live tools in one place at **[SmartBio Local Tools](https://www.smartbiocreator.top/tools/)**.
 
-## Flagship Open-Source Products
+## Need to Fix Something Right Now? (5-Second Router)
+
+| What you need to fix today | Tool (`v3.9.0`) | Direct live link (browser-local, zero uploads) |
+| --- | --- | --- |
+| Estimate Saudi EOSB payout, spell amounts in Arabic (`Tafqeet`), or convert Hijri ↔ Gregorian dates into PDF | **ArabiForm** | [Saudi EOSB PDF](https://otiapois.github.io/arabiform/ar/saudi-end-of-service-calculator-pdf/) · [Tafqeet (8 Currencies)](https://otiapois.github.io/arabiform/ar/tafqeet-numbers-to-arabic-words/) · [Hijri Converter](https://otiapois.github.io/arabiform/ar/hijri-gregorian-date-converter-pdf/) |
+| Fix broken Arabic PDF letters, BiDi/Tashkeel overlaps, or batch-fill bilingual HR & Finance PDFs from Excel/CSV | **ArabiForm** | [Launch ArabiForm](https://www.smartbiocreator.top/tools/arabiform/) · [BiDi & Print Pre-Flight](https://otiapois.github.io/arabiform/ar/arabic-pdf-bidi-preflight/) · [Attendance & Leave PDF](https://otiapois.github.io/arabiform/ar/arabic-hr-attendance-leave-pdf/) |
+| Salla, Zid, Shopify, or 1688 supplier CSV rejected (broken Arabic encoding, currency text in prices, or > 5 MB) | **ImportMedic** | [Salla / Zid CSV Fix](https://otiapois.github.io/import-medic/salla-zid-csv-import-fix/) · [1688 Supplier Mapper](https://otiapois.github.io/import-medic/supplier-csv-to-salla-zid/) · [Launch ImportMedic](https://www.smartbiocreator.top/tools/import-medic/) |
+| QuickBooks Online rejected bank CSV (`($125.50)`, `03/04/2026`, mixed currencies) or need to merge 2–10 sheets | **ImportMedic** | [CSV → QBO Pre-Flight](https://otiapois.github.io/import-medic/import-csv-to-qbo/) · [Merge Excel / CSV](https://otiapois.github.io/import-medic/merge-excel-csv-files/) |
+| Compare two Excel/CSV files (`00123 ≠ 123`) or bulk-audit product image Alt Text / SEO with a Rollback CSV | **ImportMedic** | [Compare Two Sheets](https://otiapois.github.io/import-medic/compare-excel-csv-files/) · [Bulk Image Alt-Text Audit](https://otiapois.github.io/import-medic/shopify-bulk-image-alt-text-csv/) |
+
+## Flagship Open-Source Products (Free, MIT)
 
 - **[ArabiForm](https://github.com/otiapois/arabiform)** (`v3.9.0` · **[Live Web App](https://otiapois.github.io/arabiform/)** · [SmartBio Mirror](https://www.smartbiocreator.top/tools/arabiform/) · [English](https://github.com/otiapois/arabiform/blob/main/README.md) · [العربية](https://github.com/otiapois/arabiform/blob/main/README.md#العربية) · [中文手册](https://github.com/otiapois/arabiform/blob/main/README.zh-CN.md)) — Browser-local Arabic & Unicode AcroForm studio and offline 14-mode batch CLI (`studio / tafqeet / saudi-eosb / hijri-date / preflight / inspect-prepress / fill / packet / statement-pack / diff-template / diff-batch / extract / verify / merge-ledgers`):
   - **Saudi End-of-Service Calculator (`حاسبة نهاية الخدمة` / `--mode saudi-eosb`) & Offline Hijri↔Gregorian Converter (`--mode hijri-date`)**: Estimates Saudi Labor Law Articles 84/85 payouts in integer halalas (`SAR`) paired with automatic Arabic `Tafqeet` wording, an explicit independent non-HRSD/Qiwa disclaimer, and 1-click Settlement Voucher PDF handoff; converts Hijri and Gregorian dates offline (`1900–2100`, `±1` day moon-sighting note) and auto-derives `{{HijriDate}}` during CSV/Excel batch mail merge.
@@ -31,9 +41,19 @@ Building **browser-local, zero-upload commercial utilities** for Arabic document
 
 [English](#otiapois) · **العربية** · [简体中文](#简体中文)
 
-نطوّر **أدوات تجارية مفتوحة المصدر تعمل محليًا بالكامل داخل المتصفح دون رفع أي ملفات**، ومخصّصة لمعالجة مستندات PDF العربية وعمليات جداول التجارة الإلكترونية والمحاسبة — مع سياسة أمان صارمة (`Content-Security-Policy: connect-src 'none'; worker-src 'self'`) تضمن بقاء ملفات العملاء الحسّاسة على جهازك فقط. تصفّح الأداتين معًا عبر **[مركز أدوات SmartBio المحلية](https://www.smartbiocreator.top/tools/)**.
+نطوّر **أدوات مفتوحة المصدر تعمل محليًا بالكامل داخل المتصفح دون رفع أي ملفات**، ومخصّصة لمعالجة مستندات PDF العربية وعمليات جداول التجارة الإلكترونية والمحاسبة — مع سياسة أمان صارمة (`Content-Security-Policy: connect-src 'none'; worker-src 'self'`) تضمن بقاء ملفات العملاء الحسّاسة على جهازك فقط. تصفّح الأداتين معًا عبر **[مركز أدوات SmartBio المحلية](https://www.smartbiocreator.top/tools/)**.
 
-### المشاريع الرئيسية مفتوحة المصدر
+### ماذا تريد أن تحل الآن؟ (دليل الوصول في 5 ثوانٍ)
+
+| المشكلة أو المهمة اليوم | الأداة (`v3.9.0`) | رابط التشغيل المباشر (محلي 100% دون رفع ملفات) |
+| --- | --- | --- |
+| حساب تقدير مكافأة نهاية الخدمة، أو تفقيط المبالغ بالعربية، أو تحويل التاريخ الهجري والميلادي إلى PDF | **ArabiForm** | [حاسبة نهاية الخدمة PDF](https://otiapois.github.io/arabiform/ar/saudi-end-of-service-calculator-pdf/) · [تفقيط الأرقام (8 عملات)](https://otiapois.github.io/arabiform/ar/tafqeet-numbers-to-arabic-words/) · [محول الهجري والميلادي](https://otiapois.github.io/arabiform/ar/hijri-gregorian-date-converter-pdf/) |
+| تقطّع الحروف العربية أو أخطاء الاتجاه (BiDi/التشكيل) أو تعبئة نماذج HR والمالية دفعة واحدة من Excel/CSV | **ArabiForm** | [تشغيل ArabiForm](https://www.smartbiocreator.top/tools/arabiform/) · [فحص النص العربي والطباعة](https://otiapois.github.io/arabiform/ar/arabic-pdf-bidi-preflight/) · [حضور وانصراف وإجازات PDF](https://otiapois.github.io/arabiform/ar/arabic-hr-attendance-leave-pdf/) |
+| رفض ملف منتجات سلة أو زد أو شوبيفاي أو 1688 (ترميز عربي مكسور، نص عملة في السعر، أو حجم يتجاوز 5 ميجابايت) | **ImportMedic** | [فحص وإصلاح CSV لسلة وزد](https://otiapois.github.io/import-medic/ar/salla-zid-csv-import-fix/) · [تحويل جداول 1688 لسلة وزد](https://otiapois.github.io/import-medic/ar/supplier-csv-to-salla-zid/) · [تشغيل ImportMedic](https://www.smartbiocreator.top/tools/import-medic/) |
+| رفض كشف البنك في QuickBooks Online (`($125.50)` أو `03/04/2026` أو عملات مختلطة) أو دمج 2–10 ملفات | **ImportMedic** | [فحص CSV لـ QuickBooks Online](https://otiapois.github.io/import-medic/import-csv-to-qbo/) · [دمج ملفات Excel وCSV](https://otiapois.github.io/import-medic/merge-excel-csv-files/) |
+| مقارنة ملفَي Excel/CSV بدقة الأصفار البادئة (`00123 ≠ 123`) أو تدقيق النص البديل للصور وSEO مع ملف تراجع | **ImportMedic** | [مقارنة جدولين CSV/Excel](https://otiapois.github.io/import-medic/compare-excel-csv-files/) · [تدقيق النص البديل للصور](https://otiapois.github.io/import-medic/shopify-bulk-image-alt-text-csv/) |
+
+### المشاريع الرئيسية مفتوحة المصدر (مجانية · MIT)
 
 - **[ArabiForm](https://github.com/otiapois/arabiform)** (`v3.9.0` · **[تطبيق الويب المباشر](https://otiapois.github.io/arabiform/)** · [مرآة SmartBio](https://www.smartbiocreator.top/tools/arabiform/) · [English](https://github.com/otiapois/arabiform/blob/main/README.md) · [العربية](https://github.com/otiapois/arabiform/blob/main/README.md#العربية) · [中文手册](https://github.com/otiapois/arabiform/blob/main/README.zh-CN.md)) — استوديو محلي لتعبئة نماذج PDF العربية ومتعددة اللغات مع أداة سطر أوامر دون اتصال بـ 14 وضعًا:
   - **حاسبة مكافأة نهاية الخدمة في السعودية (`--mode saudi-eosb`) ومحول التاريخ الهجري والميلادي دون اتصال (`--mode hijri-date`)**: تقدير محلي وفق المادتين 84 و85 بوحدات الهللة مع تفقيط تلقائي وتنبيه صريح بأنها أداة تقديرية مستقلة غير تابعة لوزارة الموارد البشرية أو منصة قوى، ونقل مباشر إلى قالب مخالصة نهاية الخدمة PDF؛ وتحويل هجري↔ميلادي (`1900–2100` مع تنبيه ±1 يوم لرؤية الهلال) وتعبئة تلقائية لحقل `{{HijriDate}}` في دفعات CSV/Excel.
@@ -60,9 +80,19 @@ Building **browser-local, zero-upload commercial utilities** for Arabic document
 
 [English](#otiapois) · [العربية](#العربية) · **简体中文**
 
-专注开发**纯浏览器本地运行、零文件上传**的商用工具，面向阿拉伯语文档批处理以及跨境电商/财务表格运营场景。所有计算都在用户本机完成，页面启用严格内容安全策略（`Content-Security-Policy: connect-src 'none'; worker-src 'self'`），敏感客户资料与账单文件不经过任何外部服务器。两款工具的统一在线入口见 **[SmartBio 本地工具中心](https://www.smartbiocreator.top/tools/)**。
+专注开发**纯浏览器本地运行、零文件上传**的实用工具，面向阿拉伯语文档批处理以及跨境电商/财务表格运营场景。所有计算都在用户本机完成，页面启用严格内容安全策略（`Content-Security-Policy: connect-src 'none'; worker-src 'self'`），敏感客户资料与账单文件不经过任何外部服务器。两款工具的统一在线入口见 **[SmartBio 本地工具中心](https://www.smartbiocreator.top/tools/)**。
 
-### 核心开源项目
+### 手头正遇到哪个问题？（5 秒直达路由）
+
+| 你现在要解决的具体问题 | 对应工具（`v3.9.0`） | 线上直达（浏览器本地运行，零上传） |
+| --- | --- | --- |
+| 估算沙特终了服务金（EOSB）、金额转阿语大写（`Tafqeet`）或回历↔公历互转并出 PDF | **ArabiForm** | [沙特 EOSB PDF](https://otiapois.github.io/arabiform/ar/saudi-end-of-service-calculator-pdf/) · [阿语大写（8 币种）](https://otiapois.github.io/arabiform/ar/tafqeet-numbers-to-arabic-words/) · [回历公历互转](https://otiapois.github.io/arabiform/ar/hijri-gregorian-date-converter-pdf/) |
+| 阿语 PDF 断字、双向混排/音符错位，或从 Excel/CSV 批量填充中东双语 HR/财务 PDF | **ArabiForm** | [打开 ArabiForm](https://www.smartbiocreator.top/tools/arabiform/) · [阿语 BiDi 与印刷预检](https://otiapois.github.io/arabiform/ar/arabic-pdf-bidi-preflight/) · [考勤表与请假单 PDF](https://otiapois.github.io/arabiform/ar/arabic-hr-attendance-leave-pdf/) |
+| Salla、Zid、Shopify 或 1688 供应商商品表导入报错（阿语乱码、价格带币种、超过 5 MB） | **ImportMedic** | [Salla / Zid 表格修复](https://otiapois.github.io/import-medic/ar/salla-zid-csv-import-fix/) · [1688 供应商表映射](https://otiapois.github.io/import-medic/ar/supplier-csv-to-salla-zid/) · [打开 ImportMedic](https://www.smartbiocreator.top/tools/import-medic/) |
+| QuickBooks Online 拒收银行 CSV（`($125.50)`、`03/04/2026`、混合币种）或合并 2–10 份表格 | **ImportMedic** | [CSV → QBO 银行预检](https://otiapois.github.io/import-medic/import-csv-to-qbo/) · [多表合并去重](https://otiapois.github.io/import-medic/merge-excel-csv-files/) |
+| 精确对比两份 Excel/CSV（`00123 ≠ 123`）或批量审计商品图 Alt 文本 / SEO 并附回滚表 | **ImportMedic** | [两表差异对比](https://otiapois.github.io/import-medic/compare-excel-csv-files/) · [批量图片 Alt 文本审计](https://otiapois.github.io/import-medic/shopify-bulk-image-alt-text-csv/) |
+
+### 核心开源项目（免费 · MIT）
 
 - **[ArabiForm](https://github.com/otiapois/arabiform)**（当前版本 `v3.9.0` · **[在线网页版](https://otiapois.github.io/arabiform/)** · [SmartBio 镜像](https://www.smartbiocreator.top/tools/arabiform/) · [English](https://github.com/otiapois/arabiform/blob/main/README.md) · [العربية](https://github.com/otiapois/arabiform/blob/main/README.md#العربية) · [中文手册](https://github.com/otiapois/arabiform/blob/main/README.zh-CN.md)）— 本地阿拉伯语及多语言 PDF 表单批处理工作台与 14 模式离线命令行工具（`studio / tafqeet / saudi-eosb / hijri-date / preflight / inspect-prepress / fill / packet / statement-pack / diff-template / diff-batch / extract / verify / merge-ledgers`）：
   - **沙特终了服务金估算器（`حاسبة نهاية الخدمة` / `--mode saudi-eosb`）与离线回历↔公历互转（`--mode hijri-date`）**：按沙特劳动法第 84、85 条整数哈拉拉估算，联动阿语金额大写 `Tafqeet` 与醒目非官方 HRSD/Qiwa 免责声明，一键带入离职结算凭证 PDF；离线双向转换 `1900–2100` 回历/公历（附 ±1 天观月提示），并在批量填表中自动派生 `{{HijriDate}}`。
